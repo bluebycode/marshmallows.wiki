@@ -6,10 +6,6 @@
 <br>
 
 <p align="center">
-  <a href="https://slides.com/alvarvrandkode/mmallows/fullscreen?token=s_VTj2I7">PRESENTACIÓN ONLINE</a>
-</p>
-
-<p align="center">
   <a href="https://trello.com/b/mtqS8XJu/hackaton-cybercamp-2019"><b>Trello</b> planificaci&oacute;n de hitos</a>
 </p>
 
@@ -30,8 +26,10 @@ Es una solución ideal que permite gestionar y separar por dominios estos dispos
   <img  height="450" src="docs/assets/img/infr_schema.png">
 </p>
 
-* Getting started
-  * [Acceso e Identificación en la infrastructura](/acceso)
+* [Descripción](#descripcion)
+* [¿Que hacemos?](https://slides.com/alvarvrandkode/mmallows/fullscreen?token=s_VTj2I7)
+* Pasos de uso
+  * [Acceso e Identificación en la infraestructura](/acceso)
   * [Subscripción de dispositivo a la nube](/subscripcion)
 
 
